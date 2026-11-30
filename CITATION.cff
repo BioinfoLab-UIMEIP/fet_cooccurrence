@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "fet_cooccurrence"
+message: "If you use this software, please cite the associated publication."
+type: software
+authors:
+  - family-names: Torres
+    given-names: Roberto C.
+    affiliation: "Medical Research Unit on Infectious and Parasitic Diseases (UIMEIP), Instituto Mexicano del Seguro Social (IMSS)"
+version: 1.4.0
+license: MIT
+repository-code: "https://github.com/BioinfoLab-UIMEIP/fet_cooccurrence"
+abstract: "Pairwise Fisher's exact tests between presence/absence variants read from a VCF file, accelerated with OpenMP and OpenCL."
