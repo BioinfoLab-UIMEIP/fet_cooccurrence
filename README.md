@@ -1,5 +1,7 @@
 # fet_cooccurrence
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24691042.svg)](https://doi.org/10.5281/zenodo.24691042)
+
 **fet_cooccurrence** tests all pairs of variants in a VCF file for association with **Fisher's exact test**, using hybrid **CPU (OpenMP) + GPU (OpenCL)** acceleration. For every pair it builds a 2×2 contingency table of presence/absence across samples, and reports the odds ratio, its 95% confidence interval, the exact p-value and a Bonferroni-adjusted p-value.
 
 It was developed to detect co-occurrence patterns between variants or k-mers across large collections of bacterial genomes.
@@ -75,6 +77,8 @@ Tab-delimited, one row per significant pair:
 - Tested on macOS 15 (iMac Pro, Radeon Pro Vega 56).
 
 ## Citation
+
+Software archive: [10.5281/zenodo.24691042](https://doi.org/10.5281/zenodo.24691042).
 
 If you use **fet_cooccurrence**, please cite the associated publication (see `CITATION.cff`).
 
